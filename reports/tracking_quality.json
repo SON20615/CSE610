@@ -1,0 +1,28 @@
+{
+  "all": {
+    "ball_gt_frames": 52730,
+    "ball_recall_1m": 0.6299450028446805,
+    "ball_precision_1m": 0.9279787679843553,
+    "ball_err_median_m": 0.07154814898967743,
+    "player_recall_1p5m": 0.8455201361640774,
+    "player_precision_1p5m": 0.9938210561222722,
+    "player_err_median_m": 0.2115074098110199,
+    "id_switches": 3817
+  },
+  "test_clips_36_59": {
+    "ball_gt_frames": 21158,
+    "ball_recall_1m": 0.6231212780035921,
+    "ball_precision_1m": 0.9224095711187295,
+    "ball_err_median_m": 0.06804832816123962,
+    "player_recall_1p5m": 0.8472246198931364,
+    "player_precision_1p5m": 0.9918885145210625,
+    "player_err_median_m": 0.21457692980766296,
+    "id_switches": 1367
+  },
+  "team_classifier_train_samples": 146825,
+  "team_classifier_train_class_counts": [
+    70542,
+    70247,
+    6036
+  ]
+}

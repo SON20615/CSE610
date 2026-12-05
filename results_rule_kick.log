@@ -1,0 +1,304 @@
+{
+ "kick": {
+  "rule_clean": {
+   "n_pred": 406,
+   "n_gt": 439,
+   "matched": 374,
+   "team_correct": 370,
+   "precision": 0.9113300492610837,
+   "recall": 0.8428246013667426,
+   "jF1": 0.8757396449704141,
+   "timing_mae_frames": 0.9224598930481284,
+   "team_acc": 0.9893048128342246,
+   "tol3": 0.8544378698224853,
+   "tol1": 0.7408284023668639,
+   "latency_frames": 9.0
+  },
+  "rule_noisy": {
+   "n_pred": 550,
+   "n_gt": 439,
+   "matched": 342,
+   "team_correct": 323,
+   "precision": 0.5872727272727273,
+   "recall": 0.7357630979498861,
+   "jF1": 0.6531850353892822,
+   "timing_mae_frames": 1.4035087719298245,
+   "team_acc": 0.9444444444444444,
+   "tol3": 0.6107178968655207,
+   "tol1": 0.41253791708796766,
+   "latency_frames": 9.0
+  },
+  "rule_noisy_retuned": {
+   "n_pred": 368,
+   "n_gt": 439,
+   "matched": 298,
+   "team_correct": 285,
+   "precision": 0.7744565217391305,
+   "recall": 0.6492027334851936,
+   "jF1": 0.7063197026022305,
+   "timing_mae_frames": 1.2718120805369129,
+   "team_acc": 0.9563758389261745,
+   "tol3": 0.6716232961586122,
+   "tol1": 0.49318463444857497,
+   "latency_frames": 8.8
+  },
+  "moduleA_clean": {
+   "n_pred": 439,
+   "n_gt": 439,
+   "matched": 392,
+   "team_correct": 373,
+   "precision": 0.8496583143507973,
+   "recall": 0.8496583143507973,
+   "jF1": 0.8496583143507973,
+   "timing_mae_frames": 0.7168367346938775,
+   "team_acc": 0.951530612244898,
+   "thresholds": {
+    "0": 0.575,
+    "1": 0.7499999999999999,
+    "2": 0.6499999999999999,
+    "3": 0.6749999999999999,
+    "4": 0.5999999999999999
+   },
+   "tol1": 0.7334851936218679,
+   "tol3": 0.8382687927107062,
+   "latency_frames": 13,
+   "latency_ms": 433.7671004337671
+  },
+  "moduleA_noisy": {
+   "n_pred": 486,
+   "n_gt": 439,
+   "matched": 322,
+   "team_correct": 302,
+   "precision": 0.6213991769547325,
+   "recall": 0.6879271070615034,
+   "jF1": 0.6529729729729729,
+   "timing_mae_frames": 1.2236024844720497,
+   "team_acc": 0.937888198757764,
+   "thresholds": {
+    "0": 0.575,
+    "1": 0.7499999999999999,
+    "2": 0.6499999999999999,
+    "3": 0.6749999999999999,
+    "4": 0.5999999999999999
+   },
+   "tol1": 0.4454054054054054,
+   "tol3": 0.6162162162162163,
+   "latency_frames": 13,
+   "latency_ms": 433.7671004337671
+  },
+  "rule_params": {
+   "0": {
+    "w": 5,
+    "k": 4,
+    "a": 0.2,
+    "r": 2.0,
+    "s": 0.2
+   },
+   "1": {
+    "w": 5,
+    "k": 4,
+    "a": 0.2,
+    "r": 3.0,
+    "s": 0.2
+   },
+   "2": {
+    "w": 5,
+    "k": 4,
+    "a": 0.2,
+    "r": 2.0,
+    "s": 0.2
+   },
+   "3": {
+    "w": 5,
+    "k": 4,
+    "a": 0.2,
+    "r": 3.0,
+    "s": 0.2
+   },
+   "4": {
+    "w": 5,
+    "k": 4,
+    "a": 0.2,
+    "r": 2.0,
+    "s": 0.2
+   }
+  },
+  "rule_params_noisy_retuned": {
+   "0": {
+    "w": 5,
+    "k": 3,
+    "a": 0.3,
+    "r": 3.0,
+    "s": 0.2
+   },
+   "1": {
+    "w": 5,
+    "k": 4,
+    "a": 0.25,
+    "r": 3.0,
+    "s": 0.3
+   },
+   "2": {
+    "w": 5,
+    "k": 4,
+    "a": 0.3,
+    "r": 3.0,
+    "s": 0.2
+   },
+   "3": {
+    "w": 5,
+    "k": 4,
+    "a": 0.3,
+    "r": 3.0,
+    "s": 0.2
+   },
+   "4": {
+    "w": 5,
+    "k": 4,
+    "a": 0.25,
+    "r": 3.0,
+    "s": 0.3
+   }
+  }
+ },
+ "offside_rule_judge": {
+  "gt_kick_clean": {
+   "player": {
+    "precision": 0.811,
+    "recall": 0.882,
+    "f1": 0.845,
+    "tp": 90,
+    "fp": 21,
+    "fn": 12
+   },
+   "event": {
+    "precision": 0.833,
+    "recall": 0.882,
+    "f1": 0.857,
+    "tp": 75,
+    "fp": 15,
+    "fn": 10
+   },
+   "event_tn": 339,
+   "player_f1_fold_mean": 0.834,
+   "player_f1_fold_std": 0.055,
+   "boundary_acc": 0.859,
+   "boundary_n": 185
+  },
+  "rule_kick_clean": {
+   "player": {
+    "precision": 0.8,
+    "recall": 0.784,
+    "f1": 0.792,
+    "tp": 80,
+    "fp": 20,
+    "fn": 22
+   },
+   "event": {
+    "precision": 0.805,
+    "recall": 0.776,
+    "f1": 0.79,
+    "tp": 66,
+    "fp": 16,
+    "fn": 19
+   },
+   "event_tn": 370,
+   "player_f1_fold_mean": 0.786,
+   "player_f1_fold_std": 0.041,
+   "boundary_acc": 0.873,
+   "boundary_n": 165
+  },
+  "moduleA_kick_clean": {
+   "player": {
+    "precision": 0.711,
+    "recall": 0.794,
+    "f1": 0.75,
+    "tp": 81,
+    "fp": 33,
+    "fn": 21
+   },
+   "event": {
+    "precision": 0.723,
+    "recall": 0.8,
+    "f1": 0.76,
+    "tp": 68,
+    "fp": 26,
+    "fn": 17
+   },
+   "event_tn": 375,
+   "player_f1_fold_mean": 0.734,
+   "player_f1_fold_std": 0.081,
+   "boundary_acc": 0.855,
+   "boundary_n": 166
+  },
+  "rule_kick_noisy": {
+   "player": {
+    "precision": 0.442,
+    "recall": 0.559,
+    "f1": 0.494,
+    "tp": 57,
+    "fp": 72,
+    "fn": 45
+   },
+   "event": {
+    "precision": 0.431,
+    "recall": 0.553,
+    "f1": 0.485,
+    "tp": 47,
+    "fp": 62,
+    "fn": 38
+   },
+   "event_tn": 500,
+   "player_f1_fold_mean": 0.487,
+   "player_f1_fold_std": 0.065,
+   "boundary_acc": 0.791,
+   "boundary_n": 148
+  },
+  "rule_kick_noisy_retuned": {
+   "player": {
+    "precision": 0.609,
+    "recall": 0.549,
+    "f1": 0.577,
+    "tp": 56,
+    "fp": 36,
+    "fn": 46
+   },
+   "event": {
+    "precision": 0.608,
+    "recall": 0.529,
+    "f1": 0.566,
+    "tp": 45,
+    "fp": 29,
+    "fn": 40
+   },
+   "event_tn": 395,
+   "player_f1_fold_mean": 0.571,
+   "player_f1_fold_std": 0.034,
+   "boundary_acc": 0.785,
+   "boundary_n": 135
+  },
+  "moduleA_kick_noisy": {
+   "player": {
+    "precision": 0.488,
+    "recall": 0.618,
+    "f1": 0.545,
+    "tp": 63,
+    "fp": 66,
+    "fn": 39
+   },
+   "event": {
+    "precision": 0.491,
+    "recall": 0.612,
+    "f1": 0.545,
+    "tp": 52,
+    "fp": 54,
+    "fn": 33
+   },
+   "event_tn": 464,
+   "player_f1_fold_mean": 0.544,
+   "player_f1_fold_std": 0.091,
+   "boundary_acc": 0.837,
+   "boundary_n": 141
+  }
+ }
+}

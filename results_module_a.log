@@ -1,0 +1,62 @@
+fold 3 seed 2 done  939s
+fold 3 seed 0 done  940s
+fold 0 seed 0 done  940s
+fold 0 seed 1 done  941s
+fold 1 seed 2 done  942s
+fold 0 seed 2 done  942s
+fold 2 seed 2 done  943s
+fold 4 seed 1 done  944s
+fold 1 seed 1 done  945s
+fold 4 seed 2 done  945s
+fold 2 seed 1 done  945s
+fold 1 seed 0 done  945s
+fold 3 seed 1 done  945s
+fold 4 seed 0 done  947s
+fold 2 seed 0 done  949s
+{
+  "clean": {
+    "n_pred": 439,
+    "n_gt": 439,
+    "matched": 392,
+    "team_correct": 373,
+    "precision": 0.8496583143507973,
+    "recall": 0.8496583143507973,
+    "jF1": 0.8496583143507973,
+    "timing_mae_frames": 0.7168367346938775,
+    "team_acc": 0.951530612244898,
+    "thresholds": {
+      "0": 0.575,
+      "1": 0.7499999999999999,
+      "2": 0.6499999999999999,
+      "3": 0.6749999999999999,
+      "4": 0.5999999999999999
+    },
+    "tol1": 0.7334851936218679,
+    "tol3": 0.8382687927107062,
+    "latency_frames": 13,
+    "latency_ms": 433.7671004337671
+  },
+  "noisy": {
+    "n_pred": 486,
+    "n_gt": 439,
+    "matched": 322,
+    "team_correct": 302,
+    "precision": 0.6213991769547325,
+    "recall": 0.6879271070615034,
+    "jF1": 0.6529729729729729,
+    "timing_mae_frames": 1.2236024844720497,
+    "team_acc": 0.937888198757764,
+    "thresholds": {
+      "0": 0.575,
+      "1": 0.7499999999999999,
+      "2": 0.6499999999999999,
+      "3": 0.6749999999999999,
+      "4": 0.5999999999999999
+    },
+    "tol1": 0.4454054054054054,
+    "tol3": 0.6162162162162163,
+    "latency_frames": 13,
+    "latency_ms": 433.7671004337671
+  },
+  "params": 331139
+}

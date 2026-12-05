@@ -1,0 +1,15 @@
+fold 1 seed 2 done  384s
+fold 0 seed 0 done  392s
+fold 1 seed 0 done  397s
+fold 1 seed 1 done  401s
+fold 0 seed 1 done  409s
+fold 0 seed 2 done  419s
+fold 2 seed 0 done  423s
+fold 2 seed 2 done  427s
+fold 2 seed 1 done  429s
+fold 4 seed 0 done  431s
+fold 3 seed 2 done  434s
+fold 4 seed 1 done  438s
+fold 3 seed 0 done  438s
+fold 4 seed 2 done  439s
+fold 3 seed 1 done  441s

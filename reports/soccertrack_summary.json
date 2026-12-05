@@ -1,0 +1,27 @@
+{
+  "clips": 60,
+  "video_frames": 54000,
+  "duration_seconds": 1801.8017999999997,
+  "label_rows": 54000,
+  "extra_frame_rows": 23,
+  "unlabeled_video_frames": 0,
+  "ball_missing": 1270,
+  "ball_missing_rate": 0.02351851851851852,
+  "ball_max_missing_run": 196,
+  "player_missing_boxes": 609,
+  "player_outside_boxes": 5,
+  "ball_outside_boxes": 1,
+  "fps_values": [
+    29.97
+  ],
+  "resolutions": [
+    [
+      3840,
+      2160
+    ]
+  ],
+  "gnss_files": 30,
+  "gnss_rows": 9152,
+  "gnss_missing_values": 0,
+  "gnss_duplicate_timestamps": 175
+}

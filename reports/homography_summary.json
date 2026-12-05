@@ -1,0 +1,33 @@
+{
+  "fit": {
+    "n_keypoints": 65,
+    "keypoint_fixes": {
+      "(0.0, 34.0)": "(0.0, 30.34)"
+    },
+    "err_m_mean": 0.0554280388198548,
+    "err_m_p95": 0.12681148165803507,
+    "err_m_max": 0.13913884655239434,
+    "err_px_mean": 1.542933057871207,
+    "err_px_max": 3.8172503068591905,
+    "loo_err_m_mean": 0.059037386584320166,
+    "loo_err_m_max": 0.14880677432533962
+  },
+  "frames": 54000,
+  "dropped_extra_label_rows": 23,
+  "ball_missing_frames": 1270,
+  "points_outside_pitch_by_3m": 2223,
+  "x_range": [
+    -3.068205944463236,
+    112.1356054673339
+  ],
+  "y_range": [
+    -6.3528625675923305,
+    72.80120335401976
+  ],
+  "clip_boundary": {
+    "within_clip_median_m": 0.07062971758847467,
+    "within_clip_p99_m": 0.15257647664495627,
+    "boundary_median_m": 0.12876842080413559,
+    "boundary_max_m": 14.005895252192637
+  }
+}

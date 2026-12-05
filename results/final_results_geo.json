@@ -1,0 +1,292 @@
+{
+  "module_a": {
+    "clean": {
+      "n_pred": 439,
+      "n_gt": 439,
+      "matched": 392,
+      "team_correct": 373,
+      "precision": 0.8496583143507973,
+      "recall": 0.8496583143507973,
+      "jF1": 0.8496583143507973,
+      "timing_mae_frames": 0.7168367346938775,
+      "team_acc": 0.951530612244898,
+      "thresholds": {
+        "0": 0.575,
+        "1": 0.7499999999999999,
+        "2": 0.6499999999999999,
+        "3": 0.6749999999999999,
+        "4": 0.5999999999999999
+      },
+      "tol1": 0.7334851936218679,
+      "tol3": 0.8382687927107062,
+      "latency_frames": 13,
+      "latency_ms": 433.7671004337671
+    },
+    "noisy": {
+      "n_pred": 486,
+      "n_gt": 439,
+      "matched": 322,
+      "team_correct": 302,
+      "precision": 0.6213991769547325,
+      "recall": 0.6879271070615034,
+      "jF1": 0.6529729729729729,
+      "timing_mae_frames": 1.2236024844720497,
+      "team_acc": 0.937888198757764,
+      "thresholds": {
+        "0": 0.575,
+        "1": 0.7499999999999999,
+        "2": 0.6499999999999999,
+        "3": 0.6749999999999999,
+        "4": 0.5999999999999999
+      },
+      "tol1": 0.4454054054054054,
+      "tol3": 0.6162162162162163,
+      "latency_frames": 13,
+      "latency_ms": 433.7671004337671
+    },
+    "params": 331139
+  },
+  "tuned": {
+    "rule_tol_m": {
+      "0": 0.1,
+      "1": 0.25,
+      "2": 0.1,
+      "3": 0.1,
+      "4": 0.15
+    },
+    "module_b_thr": {
+      "0": 0.85,
+      "1": 0.4,
+      "2": 0.35,
+      "3": 0.6,
+      "4": 0.4
+    }
+  },
+  "conditions": {
+    "C1_gt_kick_clean": {
+      "n_decisions": 439,
+      "n_matched": 439,
+      "rule": {
+        "player": {
+          "precision": 0.811,
+          "recall": 0.882,
+          "f1": 0.845,
+          "tp": 90,
+          "fp": 21,
+          "fn": 12
+        },
+        "event": {
+          "precision": 0.833,
+          "recall": 0.882,
+          "f1": 0.857,
+          "tp": 75,
+          "fp": 15,
+          "fn": 10
+        },
+        "event_tn": 339,
+        "player_f1_fold_mean": 0.834,
+        "player_f1_fold_std": 0.055,
+        "boundary_acc": 0.859,
+        "boundary_n": 185
+      },
+      "module_b": {
+        "player": {
+          "precision": 0.783,
+          "recall": 0.814,
+          "f1": 0.798,
+          "tp": 83,
+          "fp": 23,
+          "fn": 19
+        },
+        "event": {
+          "precision": 0.838,
+          "recall": 0.788,
+          "f1": 0.812,
+          "tp": 67,
+          "fp": 13,
+          "fn": 18
+        },
+        "event_tn": 341,
+        "player_f1_fold_mean": 0.79,
+        "player_f1_fold_std": 0.037,
+        "boundary_acc": 0.822,
+        "boundary_n": 185
+      },
+      "module_b_event_gated": {
+        "player": {
+          "precision": 0.78,
+          "recall": 0.765,
+          "f1": 0.772,
+          "tp": 78,
+          "fp": 22,
+          "fn": 24
+        },
+        "event": {
+          "precision": 0.838,
+          "recall": 0.729,
+          "f1": 0.78,
+          "tp": 62,
+          "fp": 12,
+          "fn": 23
+        },
+        "event_tn": 342,
+        "player_f1_fold_mean": 0.766,
+        "player_f1_fold_std": 0.047,
+        "boundary_acc": 0.811,
+        "boundary_n": 185
+      },
+      "module_b_line_mae_m": 0.296
+    },
+    "C2_moduleA_kick_clean": {
+      "n_decisions": 439,
+      "n_matched": 392,
+      "rule": {
+        "player": {
+          "precision": 0.711,
+          "recall": 0.794,
+          "f1": 0.75,
+          "tp": 81,
+          "fp": 33,
+          "fn": 21
+        },
+        "event": {
+          "precision": 0.723,
+          "recall": 0.8,
+          "f1": 0.76,
+          "tp": 68,
+          "fp": 26,
+          "fn": 17
+        },
+        "event_tn": 375,
+        "player_f1_fold_mean": 0.734,
+        "player_f1_fold_std": 0.081,
+        "boundary_acc": 0.855,
+        "boundary_n": 166
+      },
+      "module_b": {
+        "player": {
+          "precision": 0.706,
+          "recall": 0.755,
+          "f1": 0.73,
+          "tp": 77,
+          "fp": 32,
+          "fn": 25
+        },
+        "event": {
+          "precision": 0.741,
+          "recall": 0.741,
+          "f1": 0.741,
+          "tp": 63,
+          "fp": 22,
+          "fn": 22
+        },
+        "event_tn": 379,
+        "player_f1_fold_mean": 0.708,
+        "player_f1_fold_std": 0.092,
+        "boundary_acc": 0.819,
+        "boundary_n": 166
+      },
+      "module_b_event_gated": {
+        "player": {
+          "precision": 0.709,
+          "recall": 0.716,
+          "f1": 0.712,
+          "tp": 73,
+          "fp": 30,
+          "fn": 29
+        },
+        "event": {
+          "precision": 0.747,
+          "recall": 0.694,
+          "f1": 0.72,
+          "tp": 59,
+          "fp": 20,
+          "fn": 26
+        },
+        "event_tn": 381,
+        "player_f1_fold_mean": 0.692,
+        "player_f1_fold_std": 0.085,
+        "boundary_acc": 0.813,
+        "boundary_n": 166
+      },
+      "module_b_line_mae_m": 0.298
+    },
+    "C3_moduleA_kick_noisy": {
+      "n_decisions": 486,
+      "n_matched": 322,
+      "rule": {
+        "player": {
+          "precision": 0.488,
+          "recall": 0.618,
+          "f1": 0.545,
+          "tp": 63,
+          "fp": 66,
+          "fn": 39
+        },
+        "event": {
+          "precision": 0.491,
+          "recall": 0.612,
+          "f1": 0.545,
+          "tp": 52,
+          "fp": 54,
+          "fn": 33
+        },
+        "event_tn": 464,
+        "player_f1_fold_mean": 0.544,
+        "player_f1_fold_std": 0.091,
+        "boundary_acc": 0.837,
+        "boundary_n": 141
+      },
+      "module_b": {
+        "player": {
+          "precision": 0.473,
+          "recall": 0.608,
+          "f1": 0.532,
+          "tp": 62,
+          "fp": 69,
+          "fn": 40
+        },
+        "event": {
+          "precision": 0.505,
+          "recall": 0.612,
+          "f1": 0.553,
+          "tp": 52,
+          "fp": 51,
+          "fn": 33
+        },
+        "event_tn": 467,
+        "player_f1_fold_mean": 0.528,
+        "player_f1_fold_std": 0.105,
+        "boundary_acc": 0.794,
+        "boundary_n": 141
+      },
+      "module_b_event_gated": {
+        "player": {
+          "precision": 0.484,
+          "recall": 0.578,
+          "f1": 0.527,
+          "tp": 59,
+          "fp": 63,
+          "fn": 43
+        },
+        "event": {
+          "precision": 0.521,
+          "recall": 0.576,
+          "f1": 0.547,
+          "tp": 49,
+          "fp": 45,
+          "fn": 36
+        },
+        "event_tn": 473,
+        "player_f1_fold_mean": 0.523,
+        "player_f1_fold_std": 0.109,
+        "boundary_acc": 0.787,
+        "boundary_n": 141
+      },
+      "module_b_line_mae_m": 0.466
+    }
+  },
+  "n_events": 439,
+  "n_offside_events": 85,
+  "n_offside_players": 102
+}

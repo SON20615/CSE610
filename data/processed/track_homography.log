@@ -1,0 +1,50 @@
+D_20220220_1_0060_0090 900 frames in 567s
+D_20220220_1_0030_0060 900 frames in 571s
+D_20220220_1_0120_0150 900 frames in 576s
+D_20220220_1_0090_0120 900 frames in 579s
+D_20220220_1_0000_0030 900 frames in 580s
+D_20220220_1_0150_0180 900 frames in 580s
+[vost#0:0/rawvideo @ 0x78e109c300] Error submitting a packet to the muxer: Broken pipe
+[vost#0:0/rawvideo @ 0x77e1098300] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x77e0c40180] Error muxing a packet
+[out#0/rawvideo @ 0x77e0c40180] Task finished with error: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x78e0c40180] Error muxing a packet
+[out#0/rawvideo @ 0x78e0c40180] Task finished with error: Broken pipe
+[out#0/rawvideo @ 0x78e0c40180] Terminating thread with error: Broken pipe
+[out#0/rawvideo @ 0x77e0c40180] Terminating thread with error: Broken pipe
+[vost#0:0/rawvideo @ 0x790d098300] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x790cc40180] Error muxing a packet
+[out#0/rawvideo @ 0x790cc40180] Task finished with error: Broken pipe
+[out#0/rawvideo @ 0x790cc40180] Terminating thread with error: Broken pipe
+[vost#0:0/rawvideo @ 0x76730a4300] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x7672c3c180] Error muxing a packet
+[out#0/rawvideo @ 0x7672c3c180] Task finished with error: Broken pipe
+[out#0/rawvideo @ 0x7672c3c180] Terminating thread with error: Broken pipe
+[vost#0:0/rawvideo @ 0x7a37098300] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x7a36c40180] Error muxing a packet
+[out#0/rawvideo @ 0x7a36c40180] Task finished with error: Broken pipe
+[out#0/rawvideo @ 0x7a36c40180] Terminating thread with error: Broken pipe
+[vost#0:0/rawvideo @ 0x7867098300] Error submitting a packet to the muxer: Broken pipe
+    Last message repeated 1 times
+[out#0/rawvideo @ 0x7866c40180] Error muxing a packet
+[out#0/rawvideo @ 0x7866c40180] Task finished with error: Broken pipe
+[out#0/rawvideo @ 0x7866c40180] Terminating thread with error: Broken pipe
+/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+[out#0/rawvideo @ 0x77e0c40180] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x77e0c40180] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x78e0c40180] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x78e0c40180] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x790cc40180] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x790cc40180] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x7a36c40180] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x7a36c40180] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x7866c40180] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x7866c40180] Error closing file: Broken pipe
+[out#0/rawvideo @ 0x7672c3c180] Error writing trailer: Broken pipe
+[out#0/rawvideo @ 0x7672c3c180] Error closing file: Broken pipe
